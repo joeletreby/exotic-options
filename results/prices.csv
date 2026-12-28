@@ -1,0 +1,6 @@
+option,formula,simulated,error
+Ordinary call,9.413403,9.415434,0.013831
+"Digital, pays 10",5.045723,5.045344,0.004751
+"Down-and-out call, barrier 90",7.740221,7.741480,0.013508
+"Up-and-out call, barrier 120",1.155370,1.154955,0.002926
+Lookback,16.298645,16.295821,0.013907
